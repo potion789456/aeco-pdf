@@ -1,0 +1,18 @@
+{
+  "identifier": "default",
+  "description": "What the app window may do: open/save dialogs, read and write the PDFs you pick, window title and close.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-destroy",
+    "core:window:allow-set-title",
+    "dialog:default",
+    "fs:default",
+    "fs:allow-read-file",
+    "fs:allow-write-file",
+    {
+      "identifier": "fs:scope",
+      "allow": [{ "path": "**" }, { "path": "**/*" }, { "path": "$HOME/**" }]
+    }
+  ]
+}
